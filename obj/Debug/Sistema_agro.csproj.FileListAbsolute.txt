@@ -1,0 +1,13 @@
+C:\Users\pirat\source\repos\Sistema_agro\bin\Debug\Sistema_agro.exe.config
+C:\Users\pirat\source\repos\Sistema_agro\bin\Debug\Sistema_agro.exe
+C:\Users\pirat\source\repos\Sistema_agro\bin\Debug\Sistema_agro.pdb
+C:\Users\pirat\source\repos\Sistema_agro\bin\Debug\Guna.UI2.dll
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.csproj.AssemblyReference.cache
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.login_form.resources
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.Properties.Resources.resources
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.csproj.GenerateResource.cache
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.csproj.CoreCompileInputs.cache
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_.021DB40E.Up2Date
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.exe
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.pdb
+C:\Users\pirat\source\repos\Sistema_agro\obj\Debug\Sistema_agro.exe.config
