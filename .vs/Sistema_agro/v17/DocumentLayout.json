@@ -1,18 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\pirat\\source\\repos\\Sistema_agro\\",
+  "WorkspaceRootPath": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|c:\\users\\pirat\\source\\repos\\sistema_agro\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|c:\\users\\pirat\\source\\repos\\sis\\sistema-agro\\recomendaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:recomendaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\dashboard_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:dashboard_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\dashboard_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:dashboard_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\tips_por_cultivos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:tips_por_cultivos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\recomendaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:recomendaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|c:\\users\\pirat\\source\\repos\\sistema_agro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|c:\\users\\pirat\\source\\repos\\sistema_agro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A4238C90-DAF9-410E-8F98-9E8A8AF8006B}|Sistema_agro.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,49 +34,90 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\Sistema_agro\\User.cs",
-              "RelativeDocumentMoniker": "User.cs",
-              "ToolTip": "C:\\Users\\pirat\\source\\repos\\Sistema_agro\\User.cs",
-              "RelativeToolTip": "User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Title": "recomendaciones.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\recomendaciones.cs",
+              "RelativeDocumentMoniker": "recomendaciones.cs",
+              "ToolTip": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\recomendaciones.cs [Design]",
+              "RelativeToolTip": "recomendaciones.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T17:48:32.709Z",
+              "WhenOpened": "2025-10-02T00:22:12.054Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tips_por_cultivos.cs",
+              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\Tips_por_cultivos.cs",
+              "RelativeDocumentMoniker": "Tips_por_cultivos.cs",
+              "ToolTip": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\Tips_por_cultivos.cs",
+              "RelativeToolTip": "Tips_por_cultivos.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:43:17.844Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\Sistema_agro\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\pirat\\source\\repos\\Sistema_agro\\Form1.cs",
-              "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAowG4AAAAqAAAAAAAAAA==",
+              "Title": "Dashboard_home.cs",
+              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\Dashboard_home.cs",
+              "RelativeDocumentMoniker": "Dashboard_home.cs",
+              "ToolTip": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\Dashboard_home.cs",
+              "RelativeToolTip": "Dashboard_home.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAIwJQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T17:44:33.221Z",
+              "WhenOpened": "2025-09-11T18:03:39.343Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\Sistema_agro\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\pirat\\source\\repos\\Sistema_agro\\Form1.cs [Design]",
-              "RelativeToolTip": "Form1.cs [Design]",
+              "Title": "Dashboard_home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\Dashboard_home.cs",
+              "RelativeDocumentMoniker": "Dashboard_home.cs",
+              "ToolTip": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\Dashboard_home.cs [Design]",
+              "RelativeToolTip": "Dashboard_home.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T17:22:14.47Z",
+              "WhenOpened": "2025-09-11T18:03:02.875Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "recomendaciones.cs",
+              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\recomendaciones.cs",
+              "RelativeDocumentMoniker": "recomendaciones.cs",
+              "ToolTip": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\recomendaciones.cs",
+              "RelativeToolTip": "recomendaciones.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAADwv3cAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T00:26:19.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\pirat\\source\\repos\\sis\\Sistema-Agro\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T23:26:55.448Z"
             }
           ]
         }

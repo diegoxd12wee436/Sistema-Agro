@@ -63,9 +63,39 @@ namespace Sistema_agro.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _1892747 {
+            get {
+                object obj = ResourceManager.GetObject("1892747", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _3d_render_landscape_background_with_grassy_hills {
+            get {
+                object obj = ResourceManager.GetObject("3d-render-landscape-background-with-grassy-hills", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap agriculture_farm_land_countryside_aerial_view_green_3200x2000_3985 {
             get {
                 object obj = ResourceManager.GetObject("agriculture-farm-land-countryside-aerial-view-green-3200x2000-3985", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap cloudy_night_2675857 {
+            get {
+                object obj = ResourceManager.GetObject("cloudy-night_2675857", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -86,6 +116,16 @@ namespace Sistema_agro.Properties {
         internal static System.Drawing.Bitmap growth {
             get {
                 object obj = ResourceManager.GetObject("growth", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap sun_5127050 {
+            get {
+                object obj = ResourceManager.GetObject("sun_5127050", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

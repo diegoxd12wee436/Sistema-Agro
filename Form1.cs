@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -15,8 +16,7 @@ namespace Sistema_agro
         public login_form()
         {
             InitializeComponent();
-            this.CenterToParent();
-            //una cosita que se me ocurrio gracias a Dios
+            this.CenterToParent();            
             //cambia imagen de fondo segun la hora
             int hora = DateTime.Now.Hour;
             if (hora > 6 && hora < 18)
@@ -54,7 +54,10 @@ namespace Sistema_agro
             {
                 MessageBox.Show($"Bienvenido {usuario} :)");//muestra el msgbox
                 // aqui vamos a poner para abrir otro formulario ponganlo ustedes pls
-                this.Close(); //como prueba si funciona xd
+                //linea para convertir el otro en principal form
+                //por error de rendimiento                
+                this.DialogResult = DialogResult.OK;                
+                this.Close();
             }
             else
             {
@@ -105,7 +108,7 @@ namespace Sistema_agro
                     Username = User_reg.Text,
                     Pass = User_pass_reg.Text
                 };
-                gestion_User.Guardar(u);//por esto me daba erro nunca lo guardaba XD---------------------------------------------------------------
+                gestion_User.Guardar(u);//por esto me daba error nunca lo guardaba ---------------------------------------------------------------
                 MessageBox.Show("Registro Exitoso");
                 //ocultar el register y ir al login
                 panel_reg.Visible = false;

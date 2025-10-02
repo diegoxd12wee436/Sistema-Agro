@@ -1,0 +1,8 @@
+Frijoles,100,000,Hectareas,desarrollo ,1,10/1/2025,
+Frijoles,100,000,Hectareas,desarrollo ,1,10/1/2025,
+Frijoles,100,000,Hectareas,desarrollo ,1,10/1/2025,
+sandia,4,000,Hectareas,desarrollo ,1,10/1/2025,
+Frijoles,100,000,Hectareas,desarrollo ,1,10/1/2025,sdmkds
+Frijoles,50000,Manzanas ,Germinacion,1,10/1/2025,adsd
+sandia,2500,Manzanas ,Germinacion,1,10/1/2025,adsd
+maiz,30000,Manzanas ,Germinacion,1,10/1/2025,adsd

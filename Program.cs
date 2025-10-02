@@ -16,7 +16,11 @@ namespace Sistema_agro
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new login_form());
+            login_form log = new login_form();
+            if (log.ShowDialog() == DialogResult.OK)
+            {
+                Application.Run(new Dashboard_home());
+            }
         }
     }
 }
